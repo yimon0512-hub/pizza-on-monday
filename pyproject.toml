@@ -1,0 +1,20 @@
+[project]
+name = "pizza-on-monday"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yimon0512-hub", email = "yimon0512@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pycaret>=3.3.2",
+    "yfinance>=1.5.2",
+]
+
+[project.scripts]
+pizza-on-monday = "pizza_on_monday:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
